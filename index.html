@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>❤️ Proposal ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: Arial;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      animation: zoom 1s;
+    }
+    h1 { color: #ff4d6d; }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+    }
+    .yes { background: #ff4d6d; color: white; }
+    .no { background: #ccc; }
+    @keyframes zoom {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>Will you be mine? 💖</h1>
+  <button class="yes" onclick="yes()">Yes 😍</button>
+  <button class="no" onmouseover="move()">No 🙈</button>
+</div>
+
+<script>
+function yes() {
+  document.body.innerHTML = "<h1 style='color:white'>I love you ❤️😍</h1>";
+}
+function move() {
+  const b = document.querySelector('.no');
+  b.style.position = 'absolute';
+  b.style.top = Math.random()*400 + 'px';
+  b.style.left = Math.random()*400 + 'px';
+}
+</script>
+
+</body>
+</html>
